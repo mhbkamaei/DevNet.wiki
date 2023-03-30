@@ -1,4 +1,4 @@
 ### salam
 - [[install]]
-  -[[insinit]]
--[[remove]]
+  - [[insinit]]
+- [remove](https://google.com/)
