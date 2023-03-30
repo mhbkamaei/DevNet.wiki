@@ -1,5 +1,5 @@
 <ui>
-        <li>1</li>
+        <li style="color: red">1</li>
         <li>2</li>
         <li>
            <li>3</li>
